@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8a1676418340c310633e9529feaad3de" label="IPAddressInfo" max_length="40" name="x_1595221_iplookup_ipaddressinfo" type="collection">
+        <element label="IPアドレス" max_length="40" name="ipaddress" type="string"/>
+        <element label="都市" max_length="40" name="city" type="string"/>
+    </element>
+</database>
